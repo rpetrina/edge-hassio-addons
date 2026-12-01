@@ -1,4 +1,8 @@
 # Changelog since v0.19.6
+- merge: Sync up to upstream stable codebase 
+- ⬆️ Update louislam/uptime-kuma to v2.5.13 (#429)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - Merge pull request #1 from hassio-addons/main
 
 ⬆️ Update slixmpp to v1.18.0 (#428) 
