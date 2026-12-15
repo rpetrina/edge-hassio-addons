@@ -1,4 +1,21 @@
 # Changelog since v0.19.6
+- Address shellcheck warning 
+- merge: Sync up to upstream stable codebase 
+- ⬆️ Update alpine_3_24/nodejs to v24.24.0-r0 (#434)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
+- merge: Sync up to upstream stable codebase 
+- ⬆️ Update alpine_3_24/python3 to v3.14.11-r0 (#433)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
+- merge: Sync up to upstream stable codebase 
+- ⬆️ Update apprise to v2.4.0 (#432)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
+- merge: Sync up to upstream stable codebase 
+- ⬆️ Update cloudflare/cloudflared to v2026.12.0 (#431)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
 - merge: Sync up to upstream stable codebase 
 - ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v21.1.1 (#430)
 
