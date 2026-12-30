@@ -1,5 +1,27 @@
 # Changelog since v0.19.8
 - merge: Sync up to upstream stable codebase 
+- Resolving conflicts 
+- ⬆️ Update hassio-addons/workflows action to v5.0.1 (#441)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
+- ⬆️ Update louislam/uptime-kuma to v2.5.14 (#440)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
+- ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22.0.1 (#439)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
+- merge: Sync up to upstream stable codebase 
+- ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22 (#438)
+
+* ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22
+
+* ⬆️ Update Alpine packages for base image v22 (Alpine 3.25)
+
+---------
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>
+Co-authored-by: Franck Nijhof <git@frenck.dev> 
+- merge: Sync up to upstream stable codebase 
 - ⬆️ Update cloudflare/cloudflared to v2026.12.2 (#437)
 
 Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
