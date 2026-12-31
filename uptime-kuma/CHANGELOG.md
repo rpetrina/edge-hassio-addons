@@ -1,5 +1,11 @@
 # Changelog since v0.19.8
 - merge: Sync up to upstream stable codebase 
+- Update lockfile 
+- 📚 Update our standard files (#446)
+
+Nothing changes in what we publish, so merging this does not have to publish it again: [skip ci] 
+- ⬆️ Update apprise to v2.5.0 (#445) 
+- merge: Sync up to upstream stable codebase 
 - 🔒 Lock the actions our workflows use (#444)
 
 * 🔒 Lock the actions our workflows use
