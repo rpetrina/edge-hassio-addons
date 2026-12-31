@@ -1,5 +1,14 @@
 # Changelog since v0.19.8
 - merge: Sync up to upstream stable codebase 
+- 🔒 Lock the actions our workflows use (#444)
+
+* 🔒 Lock the actions our workflows use
+
+Nothing changes in the app itself, so merging this does not have to publish it again: [skip ci]
+
+* Run the checks of the pull request 
+- ⬆️ Move to version 6 of our workflows (#442) 
+- merge: Sync up to upstream stable codebase 
 - Resolving conflicts 
 - ⬆️ Update hassio-addons/workflows action to v5.0.1 (#441)
 
