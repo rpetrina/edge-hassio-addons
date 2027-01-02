@@ -1,5 +1,12 @@
 # Changelog since v0.19.8
 - merge: Sync up to upstream stable codebase 
+- 👷 Check and format everything with prek (#450) 
+- ♻️ Use the shared stop script of the base image (#449) 
+- ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22.1.0 (#448)
+
+Co-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com> 
+- ⬆️ Update ghcr.io/hassio-addons/base Docker tag to v22.1.0 (#447) 
+- merge: Sync up to upstream stable codebase 
 - Update lockfile 
 - 📚 Update our standard files (#446)
 
